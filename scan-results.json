@@ -1,0 +1,30 @@
+{
+    "project": "Network Security Assessment Scanner",
+    "date": "2026-12-22T14:42:59.993683+00:00",
+    "target": "127.0.0.1",
+    "ports_checked": 2,
+    "open_ports": [
+        {
+            "port": 8000,
+            "service": "Unknown",
+            "status": "open"
+        },
+        {
+            "port": 8080,
+            "service": "HTTP Alternate",
+            "status": "open"
+        }
+    ],
+    "results": [
+        {
+            "port": 8000,
+            "service": "Unknown",
+            "status": "open"
+        },
+        {
+            "port": 8080,
+            "service": "HTTP Alternate",
+            "status": "open"
+        }
+    ]
+}
